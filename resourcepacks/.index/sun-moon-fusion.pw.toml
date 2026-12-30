@@ -11,7 +11,6 @@ x-prismlauncher-version-number = 'S&MF 3'
 hash = '3374b06f35c577a9999fb3ba1370ebf7836d96b6'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
 
 [update.curseforge]
 file-id = 8868751
