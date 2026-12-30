@@ -1042,7 +1042,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "e367fcb06046b47c18733a448e9f8933df6fd9b1903043d0b6875a4ed6353129"
+hash = "22fe63415d91e4ff7eaad9972cc490c9cdda651944218b9b54a8fd3acf7ed75d"
 
 [[files]]
 file = "polytone_options.json"
