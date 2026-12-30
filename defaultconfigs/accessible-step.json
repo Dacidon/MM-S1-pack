@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "defaultConfig": {
+    "sneakHeight": 0.6,
+    "sprintHeight": 1.25,
+    "stepMode": "false",
+    "stepHeight": 1.25
+  },
+  "worlds": {
+    "world:123123": {
+      "sneakHeight": 0.6,
+      "sprintHeight": 1.25,
+      "stepMode": "step",
+      "stepHeight": 1.25
+    }
+  }
+}

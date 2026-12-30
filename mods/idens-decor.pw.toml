@@ -1,0 +1,12 @@
+name = "Iden's Decor"
+filename = "iden_decor-beta-3.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lvtoSiQS/versions/RZGZK8qD/iden_decor-beta-3.0.3.jar"
+hash-format = "sha512"
+hash = "3fa7eb65e610eaec939e0cf07808a7a00c8c392b5eea3f2a04ca41a91c108a30dce4a21bb19474b4ebc9003d324bc53a11df6dea99543a4d31fca1509e5e1fbf"
+
+[update.modrinth]
+mod-id = "lvtoSiQS"
+version = "RZGZK8qD"

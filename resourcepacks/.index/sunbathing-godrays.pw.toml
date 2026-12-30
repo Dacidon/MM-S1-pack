@@ -1,0 +1,18 @@
+filename = 'sunbathing-v1.13.zip'
+name = 'Sunbathing Godrays'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.2', '1.21.11', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.13'
+
+[download]
+hash = 'ca7735e0381652c2f8d0c0da7e57628237c1a77575c446c0f999228b8936521721aac387553db85d7fff09b07c699117d3956086ec933614458dc2e1bfdcba7f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/YSIJ1xkc/versions/iYoheI9P/sunbathing-v1.13.zip'
+
+[update.modrinth]
+mod-id = 'YSIJ1xkc'
+version = 'iYoheI9P'

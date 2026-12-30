@@ -1,0 +1,12 @@
+name = "Do Another Barrel Roll"
+filename = "DoAnotherBarrelRoll-3.9.0+1.21.1.jar"
+side = ""
+
+[download]
+url = "https://cdn.modrinth.com/data/RnDXpaMX/versions/4Gt07jBC/DoAnotherBarrelRoll-3.9.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "704df993371e911ce5fe540d42e33e118b70838f8342ea075d61dff030a49e5101d9a6a5d65dd3432a44249171d85e8c8eb5df3d248b941ccbd6df34d41dfc8f"
+
+[update.modrinth]
+mod-id = "RnDXpaMX"
+version = "4Gt07jBC"

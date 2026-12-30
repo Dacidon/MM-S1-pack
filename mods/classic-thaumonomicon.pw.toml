@@ -1,0 +1,12 @@
+name = "Classic Thaumonomicon"
+filename = "classic-thaumonomicon-1.21.1-1.0.2.jar"
+side = "server"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "62ebf246826b0fc59ea22ddab4827cd0fbb3dbdc"
+
+[update.curseforge]
+file-id = 9419922
+project-id = 1733357

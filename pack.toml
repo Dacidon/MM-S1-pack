@@ -1,0 +1,13 @@
+name = "MM S1"
+author = "dacidon"
+version = "1.1.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0b736d9aeb7a3661f917ae01cc383e8ad5ce0c8c6cd0d33e568f87df6259c96a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

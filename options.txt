@@ -1,0 +1,2 @@
+resourcePacks:["mod/punchy:resourcepacks/punchy","vanilla","generated/fragmentum_layer","mod_resources","moonlight:merged_pack","vinery:bushy_leaves","file/VanillaTweaks_r740314_MC1.21.x.zip","file/Simple Grass Flowers v2.0.0.zip","obscure_tooltips/packs/vibrant_tooltips","file/FreshAnimations_v1.11.1_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+Objects-v2.1.2.zip","file/FA+Emissive-v1.6.zip","file/Gui\u0027s HUD \u0026 UI Edition.zip","file/MM_S1_ru_translation.zip"]
+lang:ru_ru

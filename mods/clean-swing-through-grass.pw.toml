@@ -1,0 +1,12 @@
+name = "Clean Swing Through Grass"
+filename = "cleanswing-1.10-1.21.jar"
+side = "server"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "1df3892b57ad00a75c5bb4a6f6b2749aa126e548"
+
+[update.curseforge]
+file-id = 8746293
+project-id = 915308

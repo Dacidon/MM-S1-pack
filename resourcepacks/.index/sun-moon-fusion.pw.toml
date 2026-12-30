@@ -1,0 +1,18 @@
+filename = 'Sun  Moon Fusion 3.zip'
+name = 'Sun & Moon Fusion'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'S&MF 3'
+
+[download]
+hash = '3374b06f35c577a9999fb3ba1370ebf7836d96b6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8868751
+project-id = 1402613

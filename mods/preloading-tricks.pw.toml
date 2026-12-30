@@ -1,0 +1,12 @@
+name = "PreloadingTricks"
+filename = "preloading-tricks-4.0.1.jar"
+side = ""
+
+[download]
+url = "https://cdn.modrinth.com/data/FFeAJNCx/versions/IaZWHLw3/preloading-tricks-4.0.1.jar"
+hash-format = "sha512"
+hash = "2a712485ef8f27bb10a3d4ac19af43e7308ecb696d79bd07cf353de6aae3f2d760592810d3ddcfd64e776d45dbc3eece0fa2e59fa3399d0696bf0a1f5a617a83"
+
+[update.modrinth]
+mod-id = "FFeAJNCx"
+version = "IaZWHLw3"

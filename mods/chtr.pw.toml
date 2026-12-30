@@ -1,0 +1,12 @@
+name = "ChTR"
+filename = "ChTR-1.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/TYt9WXbA/versions/hwKsTayi/ChTR-1.0.jar"
+hash-format = "sha512"
+hash = "cd3e1addab6c625f75b31dd2941f57ef954dd42bb6873235b5180ab76b82ce0d7e287af41187621927382f7c638b322af82075d3d117874982c97f583a583624"
+
+[update.modrinth]
+mod-id = "TYt9WXbA"
+version = "hwKsTayi"

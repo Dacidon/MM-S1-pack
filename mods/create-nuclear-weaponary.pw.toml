@@ -1,0 +1,12 @@
+name = "Create: Nuclear Weaponary"
+filename = "cbc_nuclear-1.0.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "06d5972db0b4c0399c9176bdc23bd4840e7a1451"
+
+[update.curseforge]
+file-id = 9667093
+project-id = 1808554
