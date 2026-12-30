@@ -1,7 +1,6 @@
 name = "Punchy"
 filename = "punchy-3.2c-neoforge-1.21.1.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/8aoMKplv/versions/UdhuOSin/punchy-3.2c-neoforge-1.21.1.jar"
 hash-format = "sha512"

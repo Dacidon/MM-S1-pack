@@ -1,7 +1,6 @@
 name = "JEI Malum"
 filename = "jei_malum-1.0.jar"
 side = "server"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

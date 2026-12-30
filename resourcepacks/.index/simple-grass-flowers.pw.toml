@@ -1,6 +1,6 @@
 filename = 'Simple Grass Flowers v2.0.0.zip'
 name = 'Simple Grass Flowers'
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [

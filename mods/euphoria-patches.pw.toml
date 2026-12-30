@@ -1,7 +1,6 @@
 name = "Euphoria Patcher"
 filename = "EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/4H6sumDB/versions/f3XBhmT4/EuphoriaPatcher-1.11.7-r5.10.1-neoforge.jar"
 hash-format = "sha512"

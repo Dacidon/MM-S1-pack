@@ -1,7 +1,6 @@
 name = "Rechiseled: Chipped"
 filename = "rechiseled_chipped-2.0-1.21.1.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/ryYcxeeA/versions/UEdISMbk/rechiseled_chipped-2.0-1.21.1.jar"
 hash-format = "sha512"

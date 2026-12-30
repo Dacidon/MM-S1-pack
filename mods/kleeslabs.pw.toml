@@ -1,7 +1,6 @@
 name = "KleeSlabs"
 filename = "kleeslabs-neoforge-1.21.1-21.1.11.jar"
-side = ""
-
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

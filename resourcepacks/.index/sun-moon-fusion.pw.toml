@@ -1,6 +1,6 @@
 filename = 'Sun  Moon Fusion 3.zip'
 name = 'Sun & Moon Fusion'
-side = ''
+side = "both"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [ '1.21.11', '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]

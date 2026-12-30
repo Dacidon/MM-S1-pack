@@ -1,7 +1,6 @@
 name = "Create: Nuclear Weaponary"
 filename = "cbc_nuclear-1.0.1.jar"
 side = "both"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

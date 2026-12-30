@@ -1,6 +1,6 @@
 filename = "Gui's HUD & UI Edition.zip"
 name = "Gui's HUD & UI Edition"
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [

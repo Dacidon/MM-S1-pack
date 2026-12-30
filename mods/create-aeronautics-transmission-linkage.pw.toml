@@ -1,7 +1,6 @@
 name = "Create Aeronautics: Transmission & Linkage"
 filename = "create_aeronautics_transmission_linkage-0.2.9.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/Y1dq5ioE/versions/WoUjC6d4/create_aeronautics_transmission_linkage-0.2.9.jar"
 hash-format = "sha512"

@@ -1,7 +1,6 @@
 name = "Farsight [Forge/Neo]"
 filename = "farsight-1.21.1-5.8.jar"
 side = "client"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

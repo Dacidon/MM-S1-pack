@@ -1,7 +1,6 @@
 name = "[Let's Do] Vinery"
 filename = "letsdo-vinery-neoforge-1.5.7.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/1DWmBJVA/versions/UG2rQTsV/letsdo-vinery-neoforge-1.5.7.jar"
 hash-format = "sha512"

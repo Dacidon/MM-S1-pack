@@ -1,7 +1,6 @@
 name = "Veil"
 filename = "veil-neoforge-1.21.1-4.6.0.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/3KUWeVhG/versions/MI5M3dWo/veil-neoforge-1.21.1-4.6.0.jar"
 hash-format = "sha512"

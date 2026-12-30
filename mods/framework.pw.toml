@@ -1,7 +1,6 @@
 name = "Framework"
 filename = "framework-neoforge-1.21.1-0.13.11.jar"
-side = ""
-
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

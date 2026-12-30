@@ -1,7 +1,6 @@
 name = "Corpse"
 filename = "corpse-neoforge-1.21.1-1.1.22.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar"
 hash-format = "sha512"

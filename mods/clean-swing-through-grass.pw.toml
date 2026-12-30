@@ -1,7 +1,6 @@
 name = "Clean Swing Through Grass"
 filename = "cleanswing-1.10-1.21.jar"
 side = "server"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

@@ -1,6 +1,6 @@
 filename = 'FA+Player-v1.1.zip'
 name = 'Fresh Animations: Player Extension'
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [

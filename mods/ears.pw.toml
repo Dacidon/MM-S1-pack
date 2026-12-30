@@ -1,7 +1,6 @@
 name = "Ears"
 filename = "ears-buzz-neoforge-2.2.1-c.jar"
 side = "client"
-
 [download]
 url = "https://cdn.modrinth.com/data/mfzaZK3Z/versions/h496H0Wu/ears-buzz-neoforge-2.2.1-c.jar"
 hash-format = "sha512"

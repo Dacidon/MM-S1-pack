@@ -1,7 +1,6 @@
 name = "Just Enough Professions (JEP)"
 filename = "JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar"
-side = ""
-
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

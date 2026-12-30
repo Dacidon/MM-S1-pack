@@ -1,7 +1,6 @@
 name = "Sodium"
 filename = "sodium-neoforge-0.8.15+mc1.21.1.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15%2Bmc1.21.1.jar"
 hash-format = "sha512"

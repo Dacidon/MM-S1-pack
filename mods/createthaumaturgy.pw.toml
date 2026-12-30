@@ -1,7 +1,6 @@
 name = "Create: Thaumaturgy"
 filename = "create_thaumaturgy-1.21.1-1.0.0.jar"
 side = "both"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

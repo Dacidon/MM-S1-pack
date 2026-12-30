@@ -1,7 +1,6 @@
 name = "Gaze (A Malum Addon)"
 filename = "gaze-1.1.7.1.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/NlvaJ5WE/versions/od4ltbRo/gaze-1.1.7.1.jar"
 hash-format = "sha512"

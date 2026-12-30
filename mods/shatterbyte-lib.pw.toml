@@ -1,7 +1,6 @@
 name = "OctoLib"
 filename = "OctoLib-NEOFORGE-0.6.3.3+1.21.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/aIleBDMN/OctoLib-NEOFORGE-0.6.3.3%2B1.21.jar"
 hash-format = "sha512"

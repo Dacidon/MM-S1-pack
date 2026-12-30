@@ -1,7 +1,6 @@
 name = "Not Enough Recipe Book"
 filename = "nerb-neoforge-0.6.2.1+1.21.1.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar"
 hash-format = "sha512"

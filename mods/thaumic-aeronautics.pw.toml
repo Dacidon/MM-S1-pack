@@ -1,7 +1,6 @@
 name = "Thaumic Aeronautics"
 filename = "thaumic_aeronautics-1.21.1-1.1.0.jar"
 side = "both"
-
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

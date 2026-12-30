@@ -1,7 +1,6 @@
 name = "Clavis"
 filename = "Clavis-NEOFORGE-0.2.13+1.21.1.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/y9Xnig6p/versions/pncc8FpD/Clavis-NEOFORGE-0.2.13%2B1.21.1.jar"
 hash-format = "sha512"

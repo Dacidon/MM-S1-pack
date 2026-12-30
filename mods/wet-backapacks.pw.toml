@@ -1,7 +1,6 @@
 name = "Wet Backapacks"
 filename = "wetbackpacks.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/lgqEhwGc/versions/BKMRfQ4P/wetbackpacks.jar"
 hash-format = "sha512"

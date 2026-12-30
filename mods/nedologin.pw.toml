@@ -1,7 +1,6 @@
 name = "Nedologin"
 filename = "nedologin-3.0.0-rc4-1.21.1-fabric-neoforge.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/fnP1u8PK/versions/CsQxn44j/nedologin-3.0.0-rc4-1.21.1-fabric-neoforge.jar"
 hash-format = "sha512"

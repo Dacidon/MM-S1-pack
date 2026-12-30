@@ -1,7 +1,6 @@
 name = "Wayfinder"
 filename = "Wayfinder-NeoForge-1.2.7-mc1.21.1.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/909sOSOR/versions/G5jU4MnH/Wayfinder-NeoForge-1.2.7-mc1.21.1.jar"
 hash-format = "sha512"

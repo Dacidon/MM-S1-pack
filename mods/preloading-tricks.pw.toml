@@ -1,7 +1,6 @@
 name = "PreloadingTricks"
 filename = "preloading-tricks-4.0.1.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/FFeAJNCx/versions/IaZWHLw3/preloading-tricks-4.0.1.jar"
 hash-format = "sha512"

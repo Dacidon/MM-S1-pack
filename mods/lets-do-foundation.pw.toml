@@ -1,7 +1,6 @@
 name = "[Let's Do] Foundation"
 filename = "letsdo-foundation-neoforge-1.1.5.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/fUmGbGfK/versions/309Wpcdo/letsdo-foundation-neoforge-1.1.5.jar"
 hash-format = "sha512"

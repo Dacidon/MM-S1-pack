@@ -1,6 +1,6 @@
 filename = 'sunbathing-v1.13.zip'
 name = 'Sunbathing Godrays'
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [ '1.21.2', '1.21.11', '26.1.2', '26.2', '26.3' ]

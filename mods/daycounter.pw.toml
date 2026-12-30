@@ -1,7 +1,6 @@
 name = "Day Counter (Original)"
 filename = "daycounter-2.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/RWVRgj8Z/versions/ihwAr4nC/daycounter-1.jar"
 hash-format = "sha512"

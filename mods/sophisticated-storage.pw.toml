@@ -1,7 +1,6 @@
 name = "Sophisticated Storage"
 filename = "sophisticatedstorage-1.21.1-1.6.32.2295.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/hMlaZH8f/versions/1HtGKCEU/sophisticatedstorage-1.21.1-1.6.32.2295.jar"
 hash-format = "sha512"

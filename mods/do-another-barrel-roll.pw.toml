@@ -1,7 +1,6 @@
 name = "Do Another Barrel Roll"
 filename = "DoAnotherBarrelRoll-3.9.0+1.21.1.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/RnDXpaMX/versions/4Gt07jBC/DoAnotherBarrelRoll-3.9.0%2B1.21.1.jar"
 hash-format = "sha512"

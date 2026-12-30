@@ -1,7 +1,6 @@
 name = "KsuChat (TG Bridge)"
 filename = "ksuchat-1.0.2.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/KwzJn0I7/versions/jfSRt69u/ksuchat-1.0.2.jar"
 hash-format = "sha512"

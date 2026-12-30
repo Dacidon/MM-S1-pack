@@ -1,7 +1,6 @@
 name = "Entity Texture Features"
 filename = "entity_texture_features-7.2.11-1.21-neoforge.jar"
-side = ""
-
+side = "both"
 [download]
 url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/B3V6gc0V/entity_texture_features-7.2.11-1.21-neoforge.jar"
 hash-format = "sha512"

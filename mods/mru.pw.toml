@@ -1,7 +1,6 @@
 name = "MRU"
 filename = "mru-1.0.41+1.21.1-neoforge.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar"
 hash-format = "sha512"

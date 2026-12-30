@@ -1,7 +1,6 @@
 name = "Better Flight Revived"
 filename = "betterflight-neoforge-1.0.2.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/rfnJO0zi/versions/CY2Mrq3n/betterflight-neoforge-1.0.2.jar"
 hash-format = "sha512"

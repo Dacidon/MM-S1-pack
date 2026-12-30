@@ -1,7 +1,6 @@
 name = "Aquaculture Delight"
 filename = "aquaculturedelight-1.2.0-neoforge-1.21.1.jar"
 side = "both"
-
 [download]
 url = "https://cdn.modrinth.com/data/U9GJqWrI/versions/VFpyJiVp/aquaculturedelight-1.2.0-neoforge-1.21.1.jar"
 hash-format = "sha512"

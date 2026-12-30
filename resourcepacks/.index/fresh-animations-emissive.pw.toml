@@ -1,6 +1,6 @@
 filename = 'FA+Emissive-v1.6.zip'
 name = 'Fresh Animations: Emissive'
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [

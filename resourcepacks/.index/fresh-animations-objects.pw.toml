@@ -1,6 +1,6 @@
 filename = 'FA+Objects-v2.1.2.zip'
 name = 'Fresh Animations: Objects'
-side = 'client'
+side = "client"
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [
