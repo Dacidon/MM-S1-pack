@@ -1,6 +1,6 @@
 name = "Astral Sorcery"
 filename = "AstralSorcery-2.0.3.59.jar"
-side = "server"
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

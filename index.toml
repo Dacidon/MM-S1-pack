@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/astral-sorcery.pw.toml"
-hash = "5c3d6a555c73aef5c2412cd82bd90059148e1a7e26281dd7b3aff4a309d53221"
+hash = "671f1a7c1e2299021a3207618fc9c348f9c9b2cde2b5d5a0582559003a7e8ed1"
 metafile = true
 
 [[files]]
@@ -181,12 +181,12 @@ metafile = true
 
 [[files]]
 file = "mods/chtr.pw.toml"
-hash = "1db6607b4673323bd6e5ae5bc25582ad3daa1ea73f90fd51f600be21f06997dd"
+hash = "4a89e78f15202f1f9da3df34449610bd9ab32761465f4b1cd4d8fe0b4bc5a101"
 metafile = true
 
 [[files]]
 file = "mods/classic-thaumonomicon.pw.toml"
-hash = "1fdbad796508c7d5f9c13cc19a4fcb87dc039ae5b479281790d52ec2b5caa3fd"
+hash = "7425cbeebc595e4429488dbb65cc2caae194bf62bebafa0e545428b794da9407"
 metafile = true
 
 [[files]]
@@ -196,7 +196,7 @@ metafile = true
 
 [[files]]
 file = "mods/clean-swing-through-grass.pw.toml"
-hash = "1d7b3158655ffc30041eeb716ea472dd837ea47dea543bb0c49bb7784e5e8418"
+hash = "abcf7dea9b9d0a318ab3929bbd7cd0c6d01c4b6c853cc7b85070e1c88ddf7df7"
 metafile = true
 
 [[files]]
@@ -255,7 +255,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "2b5cbf77cb6db8f2df310b0062303947cd5ff64e74cc98d8dd6e343fde73fe07"
+hash = "43442c2b9a9d55a52d37ff277654456b46a853d5468747c95180773f300e5544"
 metafile = true
 
 [[files]]
@@ -422,7 +422,7 @@ metafile = true
 
 [[files]]
 file = "mods/feature-recycler.pw.toml"
-hash = "f8760493419b983ef7b9821482cfc9512ccf9a9511832847abc943db51808cd2"
+hash = "228bcfbf35b2cc040b029116e9dab1a717d6bd72708f7a207786c97079f83c93"
 metafile = true
 
 [[files]]
@@ -477,7 +477,7 @@ metafile = true
 
 [[files]]
 file = "mods/im-fast.pw.toml"
-hash = "062ca874468ffbd698cad7382fa9c95dcfc1b9a4509edf67114a2cb34ad1f8ae"
+hash = "e2bf1f36899fa152aa9f5c72631f13568aad50c94fc1d87c9f9b2c27889b1a8f"
 metafile = true
 
 [[files]]
@@ -507,7 +507,7 @@ metafile = true
 
 [[files]]
 file = "mods/inventory-management-deluxe.pw.toml"
-hash = "262573cdd374d4f20983219c07152d3ba3ef93be706bbf251ff9982b6fedae7c"
+hash = "b5e06b4a008dcc7df78102809f4bf83ac63607596b77eb5443f8dcf28f6b078f"
 metafile = true
 
 [[files]]
@@ -527,7 +527,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei-malum.pw.toml"
-hash = "db3bd9f9dda0be51991a89ec1a714b960361c5f0bd30357e71d03cf1b45beec3"
+hash = "6e879b2fe60fa8e3d7e21b39168cf3e2a9a3c71fd57ffe0c53a7c7feed6bb918"
 metafile = true
 
 [[files]]
@@ -576,7 +576,7 @@ metafile = true
 
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
-hash = "606895945f46bf18037d7c9916abaeedcd0b02c553941deee93af4ee31648096"
+hash = "e4c0dfd6a66bf9c3e384b08ca2a50ef965b2362563faab63cb93e6492cdabb15"
 metafile = true
 
 [[files]]
@@ -621,7 +621,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "9adf239f1863171b79735e1725bd8bbb8e7a51474d038c46bee36ad8b9f66668"
+hash = "ddf9bdaf2e16d20dc52199853458e6ef3f933a04c1a851e66d4472619fc5e0fa"
 metafile = true
 
 [[files]]
@@ -733,7 +733,7 @@ metafile = true
 
 [[files]]
 file = "mods/observerlib.pw.toml"
-hash = "f307e5b04f682d3ade5e0a580812e7bc44bc95d67e7f8fbd3113a7a4fbc8b3ba"
+hash = "594c5a4e0f2b64c8454d8f20d1c683da84702dad80fdfd1e8b762bf4f63fffa6"
 metafile = true
 
 [[files]]
@@ -743,7 +743,7 @@ metafile = true
 
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
-hash = "6b87102e0ae45e76a342eb55b121f064a5019f4055c0da26fd48884d8646577e"
+hash = "04ad83801951d21a5f8c6f01a1f5f68e30a6d0e61d84660009e2d4091162aeb5"
 metafile = true
 
 [[files]]
@@ -958,12 +958,12 @@ metafile = true
 
 [[files]]
 file = "mods/thaumaturge-casters-gauntlet.pw.toml"
-hash = "56571fe11a13e6c09371a22afe16e020bf108fbef26fb6aa98e0db9390984b82"
+hash = "1e0adcb5be99daa985cf73248aa1c6d87975d481817b185402ea96ef668af876"
 metafile = true
 
 [[files]]
 file = "mods/thaumaturge.pw.toml"
-hash = "b57fe7310b80d9af3a1662963842624e68e9cb21607d30a78e5e6ce0008c4e3a"
+hash = "35e40dfe0b3818a17797d00138cade16c311314842e9b489e55b2aef37b963ef"
 metafile = true
 
 [[files]]

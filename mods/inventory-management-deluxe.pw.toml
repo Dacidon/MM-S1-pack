@@ -1,6 +1,6 @@
 name = "Inventory Management Deluxe"
 filename = "inventorymanagement-1.21.1-NeoForge-1.0.7.jar"
-side = "server"
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"

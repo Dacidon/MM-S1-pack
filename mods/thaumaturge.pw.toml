@@ -1,6 +1,6 @@
 name = "Thaumaturge"
 filename = "thaumaturge-1.21.1-NeoForge-1.1.1.jar"
-side = "server"
+side = "both"
 [download]
 mode = "metadata:curseforge"
 hash-format = "sha1"
