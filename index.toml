@@ -1148,10 +1148,6 @@ file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7/add
 hash = "31b33ed5ab82ee6eb090ebde96506d4f50f5e2f19123f027709630955aa0b79e"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7/shaders/__pycache__/settingsRanges.cpython-311.pyc"
-hash = "3ddb5b1cc8b75e44bee617e5e1916fd64aefab240d4676dcd14380fe70457757"
-
-[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.7/shaders/block.properties"
 hash = "b28cd0ae04421fd36277daa2c46cd9c448987d834a7d4437003268a1f4258637"
 

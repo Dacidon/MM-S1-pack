@@ -4,3 +4,6 @@
 /.nojekyll
 /README.md
 /CNAME
+
+**/__pycache__/**
+**/*.pyc
