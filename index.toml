@@ -37,6 +37,10 @@ file = "mods/CraftTweaker-neoforge-1.21.1-21.0.38.jar"
 hash = "4c4a95ca706e1aec41145b2db32737f2aebf1fdedefda0b35b651cad3fa4abaf"
 
 [[files]]
+file = "mods/CreateDragonsPlus-1.11.10.jar"
+hash = "93bc920894d300cd7a5c27adb864737f06caf8e6c3546527274371c3fd46afae"
+
+[[files]]
 file = "mods/Ribbits-1.21.1-NeoForge-4.1.6.jar"
 hash = "794223f5a91b8b80a962754b5180ec3e2472db6941e9b6c1cdd49324df628389"
 
@@ -297,6 +301,10 @@ metafile = true
 file = "mods/create-design-n-decor.pw.toml"
 hash = "ca314151c1406f004b78ff41952f344031d8325b4747b60b9106305dafdbd1d5"
 metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry-2.5.5.jar"
+hash = "48cf2e3061ce6c404009fdac16ecf800f1cfb2c3041f2fc04e08205f87b12ace"
 
 [[files]]
 file = "mods/create-nuclear-weaponary.pw.toml"
