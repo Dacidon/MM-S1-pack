@@ -775,6 +775,10 @@ hash = "dfb7e4243d5b807bfd8a8380618bf1f8edae7a98fe0a69a9b08d37f519ed6b47"
 metafile = true
 
 [[files]]
+file = "mods/polymorph-neoforge-1.0.10+1.21.1.jar"
+hash = "a21753325e01e0526544127c8643744696fa930f2328c45032f32fc71893bed7"
+
+[[files]]
 file = "mods/preloading-tricks.pw.toml"
 hash = "0814460f0f265d3d84eb4af20f2494d5e37119b4f7441f4159de04c972f58422"
 metafile = true
